@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/kattler"><img src="logos/cow/cow-head-green.svg" width="96" alt="kattler"></a></p>
+
 # assets
 
 [![Format](https://img.shields.io/badge/format-svg%20%2B%20png-black?style=flat-square&logo=svg&logoColor=white)](#layout)
